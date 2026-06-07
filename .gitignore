@@ -1,0 +1,9 @@
+# Claude AI - sensitive configuration
+.claude/.env
+.claude/settings.local.json
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
